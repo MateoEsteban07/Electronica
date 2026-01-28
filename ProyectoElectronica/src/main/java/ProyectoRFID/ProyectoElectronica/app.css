@@ -1,0 +1,231 @@
+
+.root {
+    -fx-background-color: linear-gradient(
+        to right,
+        #dff5f1,
+        #bde9ef,
+        #c8d9ff
+    );
+    -fx-padding: 30;
+    -fx-font-family: "Arial";
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-border-color: black;
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    -fx-background-radius: 6;
+
+    -fx-text-fill: black;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+
+    -fx-padding: 8 18;
+    -fx-cursor: hand;
+}
+
+/* Al pasar el mouse */
+.button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+}
+
+#vbox-top {
+    -fx-padding: 10 0 20 0;
+}
+
+#vbox-top Label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #222;
+    -fx-font-weight: bold;
+}
+
+#vbox-containerH {
+    -fx-spacing: 40;
+}
+
+
+
+#vbox-left {
+    -fx-spacing: 25;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 40;
+}
+
+
+#vbox-title Label {
+    -fx-font-size: 80px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111;
+}
+
+#vbox-subtitle Label {
+    -fx-font-size: 50px;
+    
+    -fx-text-fill: #9f9f9f;
+    -fx-font-weight:100;
+}
+
+
+
+#vbox-buttons {
+    -fx-spacing: 15;
+}
+
+#vbox-buttons .button {
+    -fx-background-radius: 40;
+    -fx-border-radius:30;
+    -fx-padding: 10 24;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+     -fx-min-width: 200;
+    -fx-min-height: 52;
+}
+
+
+#vbox-buttons .button:first-child {
+    -fx-background-color: white;
+    -fx-text-fill: #111;
+    -fx-font-weight: bold;
+}
+
+
+#vbox-buttons .button:last-child {
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(0,0,0,0.25);
+    -fx-border-radius: 25;
+    -fx-text-fill: #111;
+}
+
+
+#vbox-buttons .button:hover {
+    -fx-opacity: 0.85;
+}
+
+
+#vbox-right {
+    -fx-background-image: url("rfid.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-background-size: contain;
+
+    -fx-min-width: 450;
+    -fx-min-height: 450;
+}
+
+
+#right{
+	-fx-background-image: url("acercar.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-background-size: contain;
+
+    -fx-min-width: 450;
+    -fx-min-height: 450;
+}
+
+#left{
+	-fx-spacing: 25;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 40;
+}
+
+#container{
+	-fx-font-size: 50px;
+	 -fx-spacing: 40;
+	 -fx-background-radius:20;
+	 -fx-background-color: linear-gradient(
+        to bottom right,
+        #f2e9ff,
+        #e0dbff,
+        #dbeafe
+    );
+	 -fx-max-width:1100;
+	 -fx-max-height:400;
+}
+
+#container{
+	-fx-font-size: 50px;
+	 -fx-spacing: 40;
+	 -fx-background-radius:20;
+	 -fx-background-color: #51A2FF;
+	 -fx-max-width:1100;
+	 -fx-max-height:400;
+}
+
+#containerP{
+	-fx-max-width:1600;
+	 -fx-max-height:800;
+}
+
+#l1{
+	-fx-max-width:1000;
+	-fx-text-fill:white;
+}
+
+#l2{
+	-fx-max-width:1000;
+	-fx-text-fill:white;
+}
+
+
+#statusLabel{
+	-fx-max-width:1000;
+	-fx-text-fill:white;
+	-fx-font-size:20;
+}
+
+.text-field{
+	 -fx-background-color: transparent;
+    -fx-border-color: white;
+    -fx-border-width: 2;
+    -fx-border-radius: 20;
+    -fx-background-radius: 8;
+
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.6);
+
+    -fx-font-size: 14px;
+    -fx-padding: 8 12 8 12;
+}
+
+#btn_confirmar{
+	 -fx-background-color: transparent;
+    -fx-border-color: white;
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    -fx-background-radius: 6;
+
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+
+    -fx-padding: 8 18;
+    -fx-cursor: hand;
+}
+
+#right2{
+	-fx-background-image: url("nombre2.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-background-size: contain;
+
+    -fx-min-width: 450;
+    -fx-min-height: 450;
+}
+
+#usuarioVB{
+	-fx-font-size: 25px;
+	 -fx-spacing: 40;
+	 -fx-background-radius:20;
+	 -fx-background-color: #51A2FF;
+	 -fx-max-width:1100;
+	 -fx-max-height:400;
+	 -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-margin-left: 10;
+}
+#usuarioVB.presente {
+    -fx-background-color: #52fe6b;
+}
+
